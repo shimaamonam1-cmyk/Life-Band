@@ -1,0 +1,65 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  text-align: center;
+  background-color: #f0f8ff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  color: #005b96;
+}
+
+button {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 15px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 10px;
+  background-color: #00a8cc;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #007999;
+}
+
+.page {
+  display: none;
+  padding: 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+.back-btn {
+  background-color: #777;
+}
+.app-title {
+  font-size: 2em;
+  margin-top: 50px;
+  color: #007999;
+}
+
+.app-description {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin: 20px auto;
+  width: 85%;
+  color: #444;
+}
+
+#start-page button {
+  width: 70%;
+  margin-top: 30px;
+  background-color: #00b894;
+}
+
+#start-page button:hover {
+  background-color: #009874;
+}

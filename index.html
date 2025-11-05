@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سوار الحياة | LifeBand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- صفحة البداية -->
+  <div id="start-page" class="page active">
+    <h1 class="app-title">💫 سوار الحياة | LifeBand</h1>
+    <p class="app-description">
+      تطبيق ذكي يساعد كبار السن على تذكّر مواعيد الدواء والمواعيد المهمة بسهولة من خلال إشعارات وتنبيهات مرتبطة بالسوار الذكي.
+    </p>
+    <button onclick="openPage('main-page')">🚀 ابدأ الآن</button>
+  </div>
+
+  <!-- الصفحة الرئيسية -->
+  <div id="main-page" class="page">
+    <h2>مرحباً بك 🌿</h2>
+    <button onclick="openPage('medicine-page')">💊 مواعيد الدواء</button>
+    <button onclick="openPage('appointments-page')">📅 المواعيد المهمة</button>
+  </div>
+
+  <!-- صفحة الدواء -->
+  <div id="medicine-page" class="page">
+    <h2>مواعيد الدواء</h2>
+    <input type="time" id="medicine-time">
+    <button onclick="setMedicineAlarm()">⏰ تعيين الموعد</button>
+    <p id="medicine-status"></p>
+    <button onclick="connectBluetooth()">🔗 توصيل بالسوار</button>
+    <button class="back-btn" onclick="openPage('main-page')">⬅️ رجوع</button>
+  </div>
+
+  <!-- صفحة المواعيد -->
+  <div id="appointments-page" class="page">
+    <h2>المواعيد المهمة</h2>
+    <input type="datetime-local" id="appointment-time">
+    <button onclick="setAppointment()">📆 حفظ الموعد</button>
+    <p id="appointment-status"></p>
+    <button class="back-btn" onclick="openPage('main-page')">⬅️ رجوع</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تذكير الدواء لكبار السن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main-page" class="page active">
+    <h1>مرحباً بك 🌿</h1>
+    <button onclick="openPage('medicine-page')">💊 مواعيد الدواء</button>
+    <button onclick="openPage('appointments-page')">📅 المواعيد المهمة</button>
+  </div>
+
+  <div id="medicine-page" class="page">
+    <h2>مواعيد الدواء</h2>
+    <input type="time" id="medicine-time">
+    <button onclick="setMedicineAlarm()">⏰ تعيين الموعد</button>
+    <p id="medicine-status"></p>
+    <button onclick="connectBluetooth()">🔗 توصيل بالسوار</button>
+    <button class="back-btn" onclick="openPage('main-page')">⬅️ رجوع</button>
+  </div>
+
+  <div id="appointments-page" class="page">
+    <h2>المواعيد المهمة</h2>
+    <input type="datetime-local" id="appointment-time">
+    <button onclick="setAppointment()">📆 حفظ الموعد</button>
+    <p id="appointment-status"></p>
+    <button class="back-btn" onclick="openPage('main-page')">⬅️ رجوع</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
